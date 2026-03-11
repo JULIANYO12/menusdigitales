@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin — Menú Digital</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin-styles.css">
+</head>
+
+<body class="admin-body" data-theme="dark">
+
+    <!-- ========== LOGIN SCREEN ========== -->
+    <div id="login-screen" class="login-screen">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="login-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+                        <polyline points="10 17 15 12 10 7"></polyline>
+                        <line x1="15" y1="12" x2="3" y2="12"></line>
+                    </svg>
+                </div>
+                <h1>Panel Admin</h1>
+                <p>Menú Digital — Administración</p>
+            </div>
+            <form id="login-form" class="login-form">
+                <div class="form-group">
+                    <label for="login-user">Usuario</label>
+                    <input type="text" id="login-user" placeholder="admin" required autocomplete="username">
+                </div>
+                <div class="form-group">
+                    <label for="login-pass">Contraseña</label>
+                    <input type="password" id="login-pass" placeholder="••••••" required
+                        autocomplete="current-password">
+                </div>
+                <p id="login-error" class="login-error hidden">Usuario o contraseña incorrectos</p>
+                <button type="submit" class="btn btn-primary btn-block">Ingresar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ========== ADMIN DASHBOARD ========== -->
+    <div id="admin-dashboard" class="admin-dashboard hidden">
+
+        <!-- Sidebar -->
+        <aside id="admin-sidebar" class="admin-sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 3h7v7H3z" />
+                        <path d="M14 3h7v7h-7z" />
+                        <path d="M3 14h7v7H3z" />
+                        <path d="M14 14h7v7h-7z" />
+                    </svg>
+                    <span>MenuAdmin</span>
+                </div>
+                <button id="btn-sidebar-close" class="btn-icon sidebar-close" aria-label="Cerrar menú">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="sidebar-link active" data-section="dashboard">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    <span>Dashboard</span>
+                </button>
+                <button class="sidebar-link" data-section="business">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                        </path>
+                    </svg>
+                    <span>Negocio</span>
+                </button>
+                <button class="sidebar-link" data-section="categories">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="8" y1="6" x2="21" y2="6"></line>
+                        <line x1="8" y1="12" x2="21" y2="12"></line>
+                        <line x1="8" y1="18" x2="21" y2="18"></line>
+                        <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                        <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                        <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                    </svg>
+                    <span>Categorías</span>
+                </button>
+                <button class="sidebar-link" data-section="products">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span>Productos</span>
+                </button>
+                <button class="sidebar-link" data-section="appearance">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="13.5" cy="6.5" r=".5"></circle>
+                        <circle cx="17.5" cy="10.5" r=".5"></circle>
+                        <circle cx="8.5" cy="7.5" r=".5"></circle>
+                        <circle cx="6.5" cy="12.5" r=".5"></circle>
+                        <path
+                            d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z">
+                        </path>
+                    </svg>
+                    <span>Apariencia</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="btn-preview" class="sidebar-link" title="Ver menú público">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>Ver Menú</span>
+                </button>
+                <button id="btn-logout" class="sidebar-link logout">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                    <span>Cerrar sesión</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="admin-main">
+            <!-- Top bar -->
+            <div class="admin-topbar">
+                <button id="btn-sidebar-toggle" class="btn-icon" aria-label="Menú">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <h2 id="topbar-title" class="topbar-title">Dashboard</h2>
+                <button id="btn-save-all" class="btn btn-primary btn-save-all">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                        <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                        <polyline points="7 3 7 8 15 8"></polyline>
+                    </svg>
+                    Guardar
+                </button>
+            </div>
+
+            <!-- Sections Container -->
+            <div class="admin-content">
+
+                <!-- DASHBOARD SECTION -->
+                <section id="section-dashboard" class="admin-section active">
+                    <div class="dashboard-cards">
+                        <div class="dash-card">
+                            <div class="dash-card-icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="2">
+                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                </svg>
+                            </div>
+                            <div class="dash-card-info">
+                                <span id="stat-products" class="dash-card-value">0</span>
+                                <span class="dash-card-label">Productos</span>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="2">
+                                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <div class="dash-card-info">
+                                <span id="stat-categories" class="dash-card-value">0</span>
+                                <span class="dash-card-label">Categorías</span>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="2">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </div>
+                            <div class="dash-card-info">
+                                <span id="stat-featured" class="dash-card-value">0</span>
+                                <span class="dash-card-label">Destacados</span>
+                            </div>
+                        </div>
+                        <div class="dash-card">
+                            <div class="dash-card-icon" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+                                    stroke-width="2">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <div class="dash-card-info">
+                                <span id="stat-active" class="dash-card-value">0</span>
+                                <span class="dash-card-label">Activos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-welcome">
+                        <h3>¡Bienvenido al Panel de Administración!</h3>
+                        <p>Administra tu menú digital desde aquí. Puedes crear categorías, agregar productos,
+                            personalizar tu marca y mucho más.</p>
+                        <div class="quick-actions">
+                            <button class="btn btn-outline" data-goto="products">+ Nuevo Producto</button>
+                            <button class="btn btn-outline" data-goto="categories">+ Nueva Categoría</button>
+                            <button class="btn btn-outline" data-goto="business">Editar Negocio</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- BUSINESS SECTION -->
+                <section id="section-business" class="admin-section">
+                    <h3 class="section-heading">Datos del Negocio</h3>
+                    <div class="form-card">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="biz-name">Nombre del negocio</label>
+                                <input type="text" id="biz-name" placeholder="Mi Restaurante">
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-whatsapp">WhatsApp (con código país)</label>
+                                <input type="text" id="biz-whatsapp" placeholder="573001112233">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="biz-description">Descripción</label>
+                            <textarea id="biz-description" rows="3"
+                                placeholder="Breve descripción de tu negocio"></textarea>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="biz-address">Dirección</label>
+                                <input type="text" id="biz-address" placeholder="Calle 50 #30-15">
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-hours">Horario</label>
+                                <input type="text" id="biz-hours" placeholder="Lun-Sáb 11am - 10pm">
+                            </div>
+                        </div>
+                        <h4 class="form-subtitle">Redes Sociales</h4>
+                        <div class="form-row form-row-3">
+                            <div class="form-group">
+                                <label for="biz-instagram">Instagram</label>
+                                <input type="url" id="biz-instagram" placeholder="https://instagram.com/...">
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-facebook">Facebook</label>
+                                <input type="url" id="biz-facebook" placeholder="https://facebook.com/...">
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-tiktok">TikTok</label>
+                                <input type="url" id="biz-tiktok" placeholder="https://tiktok.com/@...">
+                            </div>
+                        </div>
+                        <h4 class="form-subtitle">Imágenes</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="biz-logo">Logo (ruta o URL)</label>
+                                <input type="text" id="biz-logo" placeholder="img/logo.png">
+                                <div class="img-preview-wrap">
+                                    <img id="biz-logo-preview" class="img-preview" src="" alt="Preview logo"
+                                        onerror="this.style.display='none'">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-banner">Banner (ruta o URL)</label>
+                                <input type="text" id="biz-banner" placeholder="img/banner.jpg">
+                                <div class="img-preview-wrap">
+                                    <img id="biz-banner-preview" class="img-preview" src="" alt="Preview banner"
+                                        onerror="this.style.display='none'">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="biz-banner-title">Título del Banner</label>
+                                <input type="text" id="biz-banner-title" placeholder="¡Bienvenidos!">
+                            </div>
+                            <div class="form-group">
+                                <label for="biz-banner-subtitle">Subtítulo del Banner</label>
+                                <input type="text" id="biz-banner-subtitle" placeholder="Descubre nuestros sabores">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CATEGORIES SECTION -->
+                <section id="section-categories" class="admin-section">
+                    <div class="section-toolbar">
+                        <h3 class="section-heading">Categorías</h3>
+                        <button id="btn-add-category" class="btn btn-primary">+ Nueva Categoría</button>
+                    </div>
+                    <div id="categories-list" class="admin-list">
+                        <!-- Dynamically loaded -->
+                    </div>
+                    <!-- Category Modal -->
+                    <div id="category-modal" class="admin-modal hidden">
+                        <div class="admin-modal-backdrop"></div>
+                        <div class="admin-modal-content">
+                            <div class="admin-modal-header">
+                                <h3 id="category-modal-title">Nueva Categoría</h3>
+                                <button class="modal-close" id="category-modal-close">&times;</button>
+                            </div>
+                            <div class="admin-modal-body">
+                                <input type="hidden" id="cat-edit-id">
+                                <div class="form-group">
+                                    <label for="cat-name">Nombre</label>
+                                    <input type="text" id="cat-name" placeholder="Ej: 🍔 Hamburguesas">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cat-icon">Emoji / Icono</label>
+                                    <input type="text" id="cat-icon" placeholder="🍔">
+                                </div>
+                                <div class="form-group">
+                                    <label for="cat-order">Orden</label>
+                                    <input type="number" id="cat-order" min="1" value="1">
+                                </div>
+                            </div>
+                            <div class="admin-modal-footer">
+                                <button class="btn btn-ghost" id="category-modal-cancel">Cancelar</button>
+                                <button class="btn btn-primary" id="category-modal-save">Guardar</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PRODUCTS SECTION -->
+                <section id="section-products" class="admin-section">
+                    <div class="section-toolbar">
+                        <h3 class="section-heading">Productos</h3>
+                        <button id="btn-add-product" class="btn btn-primary">+ Nuevo Producto</button>
+                    </div>
+                    <div class="filter-bar">
+                        <select id="filter-category" class="form-select">
+                            <option value="all">Todas las categorías</option>
+                        </select>
+                        <input type="search" id="filter-search" class="form-input" placeholder="Buscar producto...">
+                    </div>
+                    <div id="products-list" class="admin-list">
+                        <!-- Dynamically loaded -->
+                    </div>
+                    <!-- Product Modal -->
+                    <div id="product-modal-admin" class="admin-modal hidden">
+                        <div class="admin-modal-backdrop"></div>
+                        <div class="admin-modal-content admin-modal-lg">
+                            <div class="admin-modal-header">
+                                <h3 id="product-modal-title">Nuevo Producto</h3>
+                                <button class="modal-close" id="product-modal-close">&times;</button>
+                            </div>
+                            <div class="admin-modal-body">
+                                <input type="hidden" id="prod-edit-id">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="prod-name">Nombre</label>
+                                        <input type="text" id="prod-name" placeholder="Hamburguesa Especial" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="prod-category">Categoría</label>
+                                        <select id="prod-category" class="form-select" required></select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prod-description">Descripción</label>
+                                    <textarea id="prod-description" rows="3"
+                                        placeholder="Ingredientes, detalles..."></textarea>
+                                </div>
+                                <div class="form-row form-row-3">
+                                    <div class="form-group">
+                                        <label for="prod-price">Precio</label>
+                                        <input type="number" id="prod-price" min="0" step="100" placeholder="25000"
+                                            required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="prod-tag">Etiqueta</label>
+                                        <select id="prod-tag" class="form-select">
+                                            <option value="">Sin etiqueta</option>
+                                            <option value="Nuevo">Nuevo</option>
+                                            <option value="Popular">Popular</option>
+                                            <option value="Recomendado">Recomendado</option>
+                                            <option value="Promo">Promo</option>
+                                            <option value="Imperdible">Imperdible</option>
+                                            <option value="Saludable">Saludable</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="prod-order">Orden</label>
+                                        <input type="number" id="prod-order" min="1" value="1">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="prod-image">Imagen (ruta o URL)</label>
+                                    <input type="text" id="prod-image" placeholder="img/products/producto.jpg">
+                                    <div class="img-preview-wrap">
+                                        <img id="prod-image-preview" class="img-preview" src="" alt="Preview"
+                                            onerror="this.style.display='none'">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group form-check-group">
+                                        <label class="form-check">
+                                            <input type="checkbox" id="prod-active" checked>
+                                            <span class="checkmark"></span>
+                                            Producto Activo
+                                        </label>
+                                    </div>
+                                    <div class="form-group form-check-group">
+                                        <label class="form-check">
+                                            <input type="checkbox" id="prod-featured">
+                                            <span class="checkmark"></span>
+                                            Destacado ⭐
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="admin-modal-footer">
+                                <button class="btn btn-ghost" id="product-modal-cancel">Cancelar</button>
+                                <button class="btn btn-primary" id="product-modal-save">Guardar</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- APPEARANCE SECTION -->
+                <section id="section-appearance" class="admin-section">
+                    <h3 class="section-heading">Apariencia</h3>
+                    <div class="form-card">
+                        <div class="form-group">
+                            <label for="app-theme">Tema por defecto</label>
+                            <select id="app-theme" class="form-select">
+                                <option value="light">Claro</option>
+                                <option value="dark">Oscuro</option>
+                            </select>
+                        </div>
+                        <h4 class="form-subtitle">Colores</h4>
+                        <div class="color-grid">
+                            <div class="form-group color-pick">
+                                <label for="color-primary">Primario</label>
+                                <div class="color-input-wrap">
+                                    <input type="color" id="color-primary" value="#e85d04">
+                                    <input type="text" id="color-primary-hex" class="color-hex" value="#e85d04">
+                                </div>
+                            </div>
+                            <div class="form-group color-pick">
+                                <label for="color-secondary">Secundario</label>
+                                <div class="color-input-wrap">
+                                    <input type="color" id="color-secondary" value="#ffba08">
+                                    <input type="text" id="color-secondary-hex" class="color-hex" value="#ffba08">
+                                </div>
+                            </div>
+                            <div class="form-group color-pick">
+                                <label for="color-accent">Acento</label>
+                                <div class="color-input-wrap">
+                                    <input type="color" id="color-accent" value="#d00000">
+                                    <input type="text" id="color-accent-hex" class="color-hex" value="#d00000">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div id="admin-toast" class="admin-toast hidden">
+        <span id="admin-toast-text"></span>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
