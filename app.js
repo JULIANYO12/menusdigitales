@@ -147,11 +147,36 @@
             console.warn('Cargando desde localStorage:', error.message);
             const cached = localStorage.getItem(CONFIG.LOCALSTORAGE_KEY);
             if (cached) {
-                appData = JSON.parse(cached);
+                try {
+                    appData = JSON.parse(cached);
+                } catch (parseError) {
+                    console.warn('Datos locales invalidos:', parseError.message);
+                    localStorage.removeItem(CONFIG.LOCALSTORAGE_KEY);
+                }
             } else {
-                console.error('No se pudo cargar el menú.');
-                return;
+                appData = null;
             }
+        }
+
+        if (!appData || !Array.isArray(appData.categories) || !Array.isArray(appData.products)) {
+            appData = {
+                business: {
+                    name: 'Menú Digital',
+                    description: 'Nuestro menú',
+                    logo: 'img/logo.png',
+                    banner: 'img/banner.jpg',
+                    bannerTitle: 'Bienvenidos',
+                    bannerSubtitle: 'Descubre nuestros productos',
+                    theme: 'light',
+                    whatsapp: '',
+                    social: {},
+                    colors: {},
+                    address: '',
+                    hours: ''
+                },
+                categories: [],
+                products: []
+            };
         }
 
         // Cargar carrito desde localStorage

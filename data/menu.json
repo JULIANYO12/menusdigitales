@@ -1,0 +1,296 @@
+{
+  "business": {
+    "name": "La Brasería Gourmet",
+    "description": "Cocina artesanal con los mejores ingredientes, sabores auténticos y una experiencia gastronómica única.",
+    "logo": "img/logo.png",
+    "whatsapp": "573001112233",
+    "banner": "img/banner.jpg",
+    "bannerTitle": "¡Bienvenidos a La Brasería!",
+    "bannerSubtitle": "Descubre nuestros sabores únicos, hechos con pasión y los mejores ingredientes.",
+    "theme": "light",
+    "currency": "COP",
+    "currencySymbol": "$",
+    "social": {
+      "instagram": "https://instagram.com/labraseria",
+      "facebook": "https://facebook.com/labraseria",
+      "tiktok": ""
+    },
+    "colors": {
+      "primary": "#e85d04",
+      "secondary": "#ffba08",
+      "accent": "#d00000",
+      "background": "#ffffff",
+      "surface": "#f8f9fa",
+      "text": "#212529",
+      "textLight": "#6c757d"
+    },
+    "address": "Calle 50 #30-15, Centro Comercial Plaza Mayor",
+    "hours": "Lun-Sáb 11:00am - 10:00pm | Dom 12:00pm - 8:00pm"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "🍔 Hamburguesas",
+      "icon": "🍔",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "🍕 Pizzas",
+      "icon": "🍕",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "🥗 Ensaladas",
+      "icon": "🥗",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "🍗 Pollo",
+      "icon": "🍗",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "🥤 Bebidas",
+      "icon": "🥤",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": 6,
+      "name": "🍰 Postres",
+      "icon": "🍰",
+      "order": 6,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "name": "Hamburguesa Clásica",
+      "description": "Carne de res 150g, lechuga, tomate, cebolla caramelizada y salsa de la casa.",
+      "price": 18000,
+      "image": "img/products/hamburguesa-clasica.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Popular",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "categoryId": 1,
+      "name": "Hamburguesa Doble Smash",
+      "description": "Doble carne smash 200g, queso cheddar fundido, pepinillos y salsa BBQ ahumada.",
+      "price": 28000,
+      "image": "img/products/hamburguesa-doble.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Recomendado",
+      "order": 2
+    },
+    {
+      "id": 3,
+      "categoryId": 1,
+      "name": "Hamburguesa Crispy Chicken",
+      "description": "Pechuga empanizada crocante, coleslaw, jalapeños y mayo chipotle.",
+      "price": 22000,
+      "image": "img/products/hamburguesa-chicken.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "Nuevo",
+      "order": 3
+    },
+    {
+      "id": 4,
+      "categoryId": 1,
+      "name": "Hamburguesa BBQ Bacon",
+      "description": "Carne angus 200g, tocineta crocante, aros de cebolla y salsa BBQ.",
+      "price": 32000,
+      "image": "img/products/hamburguesa-bbq.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 4
+    },
+    {
+      "id": 5,
+      "categoryId": 2,
+      "name": "Pizza Margherita",
+      "description": "Salsa pomodoro artesanal, mozzarella fresca y albahaca.",
+      "price": 25000,
+      "image": "img/products/pizza-margherita.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 1
+    },
+    {
+      "id": 6,
+      "categoryId": 2,
+      "name": "Pizza Pepperoni",
+      "description": "Pepperoni premium, queso mozzarella gratinado y orégano italiano.",
+      "price": 28000,
+      "image": "img/products/pizza-pepperoni.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Popular",
+      "order": 2
+    },
+    {
+      "id": 7,
+      "categoryId": 2,
+      "name": "Pizza Hawaiana",
+      "description": "Jamón de cerdo, piña caramelizada y queso mozzarella.",
+      "price": 27000,
+      "image": "img/products/pizza-hawaiana.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 3
+    },
+    {
+      "id": 8,
+      "categoryId": 3,
+      "name": "Ensalada César",
+      "description": "Pollo grillado, lechuga romana, crutones, parmesano y aderezo César.",
+      "price": 20000,
+      "image": "img/products/ensalada-cesar.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "Saludable",
+      "order": 1
+    },
+    {
+      "id": 9,
+      "categoryId": 3,
+      "name": "Ensalada Tropical",
+      "description": "Mix de lechugas, mango, aguacate, palmitos y vinagreta de maracuyá.",
+      "price": 18000,
+      "image": "img/products/ensalada-tropical.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Nuevo",
+      "order": 2
+    },
+    {
+      "id": 10,
+      "categoryId": 4,
+      "name": "Pollo Broaster x4",
+      "description": "4 piezas de pollo broaster crujiente, acompañado de papas fritas y ensalada.",
+      "price": 26000,
+      "image": "img/products/pollo-broaster.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Recomendado",
+      "order": 1
+    },
+    {
+      "id": 11,
+      "categoryId": 4,
+      "name": "Alitas BBQ x8",
+      "description": "8 alitas de pollo bañadas en salsa BBQ ahumada con ajonjolí.",
+      "price": 24000,
+      "image": "img/products/alitas-bbq.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "Popular",
+      "order": 2
+    },
+    {
+      "id": 12,
+      "categoryId": 4,
+      "name": "Pechuga Grillada",
+      "description": "Pechuga de pollo a la plancha con vegetales salteados y arroz.",
+      "price": 22000,
+      "image": "img/products/pechuga-grillada.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 3
+    },
+    {
+      "id": 13,
+      "categoryId": 5,
+      "name": "Limonada Natural",
+      "description": "Limonada recién exprimida con hierbabuena y hielo.",
+      "price": 7000,
+      "image": "img/products/limonada.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 1
+    },
+    {
+      "id": 14,
+      "categoryId": 5,
+      "name": "Jugo de Maracuyá",
+      "description": "Jugo natural de maracuyá, refrescante y tropical.",
+      "price": 8000,
+      "image": "img/products/jugo-maracuya.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 2
+    },
+    {
+      "id": 15,
+      "categoryId": 5,
+      "name": "Malteada de Oreo",
+      "description": "Malteada cremosa con helado de vainilla y galleta Oreo triturada.",
+      "price": 14000,
+      "image": "img/products/malteada-oreo.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Recomendado",
+      "order": 3
+    },
+    {
+      "id": 16,
+      "categoryId": 5,
+      "name": "Cerveza Artesanal",
+      "description": "Cerveza artesanal tipo IPA, sabor cítrico y refrescante.",
+      "price": 12000,
+      "image": "img/products/cerveza.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "",
+      "order": 4
+    },
+    {
+      "id": 17,
+      "categoryId": 6,
+      "name": "Brownie con Helado",
+      "description": "Brownie de chocolate tibio con helado de vainilla y salsa de chocolate.",
+      "price": 15000,
+      "image": "img/products/brownie.jpg",
+      "featured": true,
+      "active": true,
+      "tag": "Imperdible",
+      "order": 1
+    },
+    {
+      "id": 18,
+      "categoryId": 6,
+      "name": "Cheesecake de Frutos Rojos",
+      "description": "Cheesecake cremoso con coulis de frutos rojos y menta fresca.",
+      "price": 16000,
+      "image": "img/products/cheesecake.jpg",
+      "featured": false,
+      "active": true,
+      "tag": "Nuevo",
+      "order": 2
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "admin123"
+  }
+}
